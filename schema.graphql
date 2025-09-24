@@ -1,0 +1,10 @@
+type HederaTransaction @entity {
+  id: ID!
+  block: Int!
+  from: String! @index
+  to: String! @index
+  value: BigInt!
+  txHash: String!
+  timestamp: DateTime!
+  indexedAt: DateTime!
+}
